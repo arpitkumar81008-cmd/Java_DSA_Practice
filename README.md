@@ -14,3 +14,4 @@ Personal practice repository for **Core Java, Data Structures & Algorithms (Leet
 | Date | # | Problem | Approach | Complexity |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026-11-25 | 414 | [Third Maximum Number](03-dsa-leetcode/LC0414_ThirdMaximumNumber_2026_11_25.java) | Single-pass `Long.MIN_VALUE` trackers | `O(n)` Time / `O(1)` Space |
+| 2026-12-24 | 1768 | [Merge Strings Alternately](03-dsa-leetcode/LC1768_MergeStringsAlternately_2026_12_24.java) | Single-loop pre-sized `StringBuilder` | `O(n + m)` Time / `O(n + m)` Space |

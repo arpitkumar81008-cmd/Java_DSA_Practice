@@ -33,7 +33,7 @@ Designed so Java + DSA momentum stays strong every week while building HTML, CSS
 
 #### Stage 1: Core Java & OOP Upgrade
 - [x] **1.1:** Edge-Case Thinking, `Integer.MIN_VALUE`, & Java Memory Model (Stack vs. Heap, `==` vs `.equals()`) *(Completed 2026-11-25 — Solved LeetCode #414)*
-- [ ] **1.2:** `String` Pool & Mastering `StringBuilder` for DSA
+- [x] **1.2:** `String` Pool & Mastering `StringBuilder` for DSA *(Completed 2026-12-24 — Solved LeetCode #1768)*
 - [ ] **1.3:** Classes, Constructors, `this`, & `static` in JVM Memory
 - [ ] **1.4:** Inheritance, `super`, & Runtime Polymorphism (Overloading vs. Overriding)
 - [ ] **1.5:** `abstract` Classes vs. `interface`s & Multi-File `package`s
