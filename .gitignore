@@ -1,0 +1,13 @@
+# Compiled Java bytecode
+*.class
+*.jar
+*.war
+*.ear
+
+# Local AI session memory & IDE/OS files (kept local, excluded from public repo)
+MEMORY.md
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

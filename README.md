@@ -1,0 +1,16 @@
+# Java_DSA_Practice
+
+Personal practice repository for **Core Java, Data Structures & Algorithms (LeetCode), Backend Foundations, and Web Development** — organized by topic and date (`TopicName_YYYY_MM_DD`).
+
+## Folder Structure
+- `01-core-java/` — Core Java, Memory Model, `StringBuilder`, OOP, Packages, Exceptions
+- `02-collections-modern-java/` — Collections Framework, Generics, Lambdas & Streams
+- `03-dsa-leetcode/` — LeetCode problem solutions with time/space complexity notes
+- `04-backend-foundations/` — File I/O, Maven, JUnit, Concurrency, SQL/JDBC
+- `05-projects/` — Progressive CLI & Full-Stack Java projects
+- `06-web-dev/` — HTML5, CSS3, and JavaScript practice builds
+
+## Solved LeetCode Log
+| Date | # | Problem | Approach | Complexity |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-11-25 | 414 | [Third Maximum Number](03-dsa-leetcode/LC0414_ThirdMaximumNumber_2026_11_25.java) | Single-pass `Long.MIN_VALUE` trackers | `O(n)` Time / `O(1)` Space |
