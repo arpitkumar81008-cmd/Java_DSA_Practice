@@ -35,7 +35,7 @@ Designed so Java + DSA momentum stays strong every week while building HTML, CSS
 - [x] **1.1:** Edge-Case Thinking, `Integer.MIN_VALUE`, & Java Memory Model (Stack vs. Heap, `==` vs `.equals()`) *(Completed 2026-11-25 — Solved LeetCode #414)*
 - [x] **1.2:** `String` Pool & Mastering `StringBuilder` for DSA *(Completed 2026-12-24 — Solved LeetCode #1768)*
 - [x] **1.3:** Classes, Constructors, `this`, & `static` in JVM Memory *(Completed 2026-12-27 — Solved LeetCode #1603)*
-- [ ] **1.4:** Inheritance, `super`, & Runtime Polymorphism (Overloading vs. Overriding)
+- [x] **1.4:** Inheritance, `super`, & Runtime Polymorphism (Overloading vs. Overriding) *(Completed 2026-12-29 — Solved LeetCode #121)*
 - [ ] **1.5:** `abstract` Classes vs. `interface`s & Multi-File `package`s
 - [ ] **1.6:** Exception Handling (`try-catch-finally`, Checked vs. Unchecked, Custom Exceptions)
 - [ ] **Project A1 (CLI):** Multi-Package *Campus / Personal Banking System* (`05-projects/`)
