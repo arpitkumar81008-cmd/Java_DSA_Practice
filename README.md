@@ -17,3 +17,4 @@ Personal practice repository for **Core Java, Data Structures & Algorithms (Leet
 | 2026-12-24 | 1768 | [Merge Strings Alternately](03-dsa-leetcode/LC1768_MergeStringsAlternately_2026_12_24.java) | Single-loop pre-sized `StringBuilder` | `O(n + m)` Time / `O(n + m)` Space |
 | 2026-12-27 | 1603 | [Design Parking System](03-dsa-leetcode/LC1603_DesignParkingSystem_2026_12_27.java) | Encapsulated `int[]` slot array + post-decrement | `O(1)` Time / `O(1)` Space |
 | 2026-12-28 | 121 | [Best Time to Buy and Sell Stock](03-dsa-leetcode/LC0121_BestTimeToBuyAndSellStock_2026_12_28.java) | Single-pass running `minPrice` tracker | `O(n)` Time / `O(1)` Space |
+| 2026-12-29 | 283 | [Move Zeroes](03-dsa-leetcode/LC0283_MoveZeroes_2026_12_29.java) | Single-pass Two-Pointer (`insertPosition`) | `O(n)` Time / `O(1)` Space |
