@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Step 2: Forms &amp; Inputs</title>
+</head>
+<body>
+
+    <h1>Contact / Sign-Up Form</h1>
+
+    <!-- Build ONE <form> containing these 4 items:
+         Step 1: A text input for Name with a <label> (use type="text" and placeholder="Enter your name")
+         Step 2: An email input with a <label> (use type="email" and required)
+         Step 3: A password input with a <label> (use type="password" and required)
+         Step 4: A submit button: <button type="submit">Submit</button>
+         (Tip: Put <br><br> between inputs so each field sits on its own clean line!)
+    -->
+
+    <form>
+        <table>
+            <tr>
+                <!-- Step 1: Name -->
+                <td><label for="name">Name:</label></td>
+                <td><input type="text" id="name" name="name" placeholder="Enter your name" required></td>
+            </tr>
+            <tr>
+                <!-- Step 2: Email -->
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" id="email" name="email" placeholder="Enter your email" required></td>
+            </tr>
+            <tr>
+                <!-- Step 3: Password -->
+                <td><label for="password">Password:</label></td>
+                <td><input type="password" id="password" name="password" placeholder="Enter your password" required></td>
+            </tr>
+            <tr>
+                <!-- Step 4: Submit Button -->
+                <td colspan="2" align="center"><button type="submit">Submit</button></td>
+            </tr>
+        </table>
+        <br><br>
+    </form>
+
+</body>
+</html>

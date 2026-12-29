@@ -78,7 +78,7 @@ Designed so Java + DSA momentum stays strong every week while building HTML, CSS
 
 #### Module W1: Semantic HTML5 & Page Structure (`06-web-dev/`)
 - [ ] **W1.1:** How the Browser & HTTP Work, Semantic Tags (`header`, `main`, `section`, `article`), Links & Lists
-- [ ] **W1.2:** Forms, Inputs, Validation Attributes, & Tables
+- [x] **W1.2:** Forms, Inputs, Validation Attributes, & Tables *(Completed 2026-12-29 — `HTMLStep1` & `HTMLStep2`)*
 - [ ] **Mini-Build W1:** Personal Developer Portfolio & DSA Progress Skeleton Page
 
 #### Module W2: Modern CSS3 & Responsive Layouts
