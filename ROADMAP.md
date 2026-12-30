@@ -37,7 +37,7 @@ Designed so Java + DSA momentum stays strong every week while building HTML, CSS
 - [x] **1.3:** Classes, Constructors, `this`, & `static` in JVM Memory *(Completed 2026-12-27 — Solved LeetCode #1603)*
 - [x] **1.4:** Inheritance, `super`, & Runtime Polymorphism (Overloading vs. Overriding) *(Completed 2026-12-29 — Solved LeetCode #121)*
 - [x] **1.5:** `abstract` Classes vs. `interface`s & Multi-File `package`s *(Completed 2026-12-29 — Solved LeetCode #283)*
-- [ ] **1.6:** Exception Handling (`try-catch-finally`, Checked vs. Unchecked, Custom Exceptions)
+- [x] **1.6:** Exception Handling (`try-catch-finally`, Checked vs. Unchecked, Custom Exceptions) *(Completed 2026-12-30 — Solved LeetCode #268)*
 - [ ] **Project A1 (CLI):** Multi-Package *Campus / Personal Banking System* (`05-projects/`)
 
 #### Stage 2: Java Collections & Modern Java Power-Up
@@ -82,7 +82,7 @@ Designed so Java + DSA momentum stays strong every week while building HTML, CSS
 - [ ] **Mini-Build W1:** Personal Developer Portfolio & DSA Progress Skeleton Page
 
 #### Module W2: Modern CSS3 & Responsive Layouts
-- [ ] **W2.1:** Box Model (`margin`, `border`, `padding`), Selectors, Typography, & Colors/Variables
+- [x] **W2.1:** Box Model (`margin`, `border`, `padding`), Selectors, Typography, & Colors/Variables *(Completed 2026-12-30 — Profile Card with Avatar)*
 - [ ] **W2.2:** Flexbox Mastery (1D Alignment, Navbars, Cards)
 - [ ] **W2.3:** CSS Grid & Responsive Design (`@media` queries, mobile-first layouts)
 - [ ] **Mini-Build W2:** Styled Responsive Dashboard UI (which we will later power with Java!)

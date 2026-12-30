@@ -4,8 +4,9 @@
 *.war
 *.ear
 
-# Local AI session memory & IDE/OS files (kept local, excluded from public repo)
+# Local AI session memory, knowledge graph build artifacts & IDE/OS files
 MEMORY.md
+graphify-out/
 .vscode/
 .idea/
 *.iml
