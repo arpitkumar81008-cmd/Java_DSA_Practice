@@ -3,12 +3,50 @@ import java.util.Arrays;
 /**
  * LeetCode #283 — Move Zeroes (LeetCode 75 #10)
  * Link: https://leetcode.com/problems/move-zeroes/
- * Time Complexity: O(n) single pass | Space Complexity: O(1)
- * Benchmark: 2 ms (Beats 97.78%) | 47.16 MB (Beats 72.52%)
  * Solved: 2026-12-29
  */
 public class LC0283_MoveZeroes_2026_12_29 {
 
+    /**
+     * Iteration 1 (Nested scan with labeled `break loop`):
+     * Time: O(n^2) | Space: O(1) | Benchmark: 31 ms (Beats 5.79%) | 47.11 MB (72.52%)
+     */
+    public void moveZeroesV1(int[] nums) {
+        loop:
+        for (int i = 0; i < nums.length - 1; i++) {
+            if (nums[i] == 0) {
+                int j = i;
+                while (nums[++j] == 0) {
+                    if (j == nums.length - 1) {
+                        break loop;
+                    }
+                }
+                nums[i] = nums[j];
+                nums[j] = 0;
+            }
+        }
+    }
+
+    /**
+     * Iteration 2 (Two-pass write pointer + trailing zero fill):
+     * Time: O(n) | Space: O(1) | Benchmark: 2 ms (Beats 97.78%) | 47.39 MB (36.18%)
+     */
+    public void moveZeroesV2(int[] nums) {
+        int insertPosition = 0;
+        for (int n : nums) {
+            if (n != 0) {
+                nums[insertPosition++] = n;
+            }
+        }
+        for (int i = insertPosition; i < nums.length; i++) {
+            nums[i] = 0;
+        }
+    }
+
+    /**
+     * Iteration 3 (Final — Optimal single-pass minimal writes):
+     * Time: O(n) | Space: O(1) | Benchmark: 2 ms (Beats 97.78%) | 47.16 MB (72.52%)
+     */
     public void moveZeroes(int[] nums) {
         int insertPosition = 0;
         for (int i = 0; i < nums.length; i++) {
